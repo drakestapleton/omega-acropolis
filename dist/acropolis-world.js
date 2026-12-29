@@ -33,7 +33,7 @@
       pos: [0.0, 7.6, -2.5],
       pinOffset: 2.2,
       cam: { yaw: 0.36, pitch: 0.24, dist: 21.5, tx: 0.0, ty: 7.8, tz: -2.2 },
-      routes: { aienos: '/omega/', interplane: '/omega/', standalone: '#omega-singularity' },
+      routes: { aienos: '/omega/', forge: '/omega/', standalone: '#omega-singularity' },
       desc: 'Unifies omega-mv, omega-helix, omega-turbo, omega-gpu-driver, aienux, and omega-4k-merkle: 408 B seed to 281 KB static GPU runner with zero CUDA, HIP, ROCr, Vulkan, OpenCL, or libc.',
       receipt: 'SILICON: 459 TFLOPS NVFP4 & 260,243 tok/s BF16 on GB10\n4K MERKLE: 119.8 fps Delta render (5.14x vs ffmpeg, -83% J)'
     },
@@ -48,14 +48,14 @@
       pos: [12.4, 4.1, 7.4],
       pinOffset: 4.1,
       cam: { yaw: 1.02, pitch: 0.24, dist: 15.5, tx: 10.6, ty: 4.5, tz: 6.4 },
-      routes: { aienos: '/agora/', interplane: '/papers/', standalone: '#harmonia-nebula' },
+      routes: { aienos: '/agora/', forge: '/papers/', standalone: '#harmonia-nebula' },
       desc: 'Unifies omega-harmonia, HARMONIA-DSL, omega-math, omega-dsp, omega-dna, and omega-actuary: Phi/pi/epsilon/Lambda/Delta/Psi operators, 208.9M-digit NTT big-int, 281x DNA alignment, 48 kHz zero-XRun audio.',
       receipt: 'MATH & DNA: <= 1.78e-15 Lean 4/Wolfram parity | 20.16M pol/s\nGENOMICS: 5.4x-281x Delta re-call with clinical Merkle chain'
     },
     {
       id: 'forge',
       sigil: '\u039B',
-      name: 'Interplane Forge & Fabric',
+      name: 'Omega Forge & Fabric',
       role: 'BFT CI, 137K RPS HTTP & Sovereign Mesh',
       epithet: 'MERKABA BASTION',
       accent: 'azure',
@@ -63,8 +63,8 @@
       pos: [-12.2, 5.2, -7.8],
       pinOffset: 4.4,
       cam: { yaw: -1.04, pitch: 0.26, dist: 16.5, tx: -10.2, ty: 5.4, tz: -6.5 },
-      routes: { aienos: '/verify/', interplane: '/forge/', standalone: '#interplane-forge' },
-      desc: 'Unifies interplane-forge, omega-forge-ci, omega-httpd, omega-pipe, omega-link, omega-route, omega-photos, omega-omds, and omega-zeroip: 4-strand anti-SolarWinds CI (28x vs gcc+make) and 32 KB HTTP server.',
+      routes: { aienos: '/verify/', forge: '/forge/', standalone: '#omega-forge' },
+      desc: 'Unifies omega-forge, omega-forge-ci, omega-httpd, omega-pipe, omega-link, omega-route, omega-photos, omega-omds, and omega-zeroip: 4-strand anti-SolarWinds CI (28x vs gcc+make) and 32 KB HTTP server.',
       receipt: 'HTTPD & CI: 137,223 RPS on Pi 5 (1.68x vs Nginx, 42x less RAM)\nFABRIC: OMLK01 Ed25519 link | 1.31M ship/s | OMIMG01 & OMDS01'
     },
     {
@@ -78,7 +78,7 @@
       pos: [-11.8, 4.1, 8.6],
       pinOffset: 4.0,
       cam: { yaw: -0.78, pitch: 0.24, dist: 15.8, tx: -9.9, ty: 4.4, tz: 7.4 },
-      routes: { aienos: '/aien/', interplane: '/sovereign-intelligence/', standalone: '#aien-constellation' },
+      routes: { aienos: '/aien/', forge: '/sovereign-intelligence/', standalone: '#aien-constellation' },
       desc: 'Unifies omega-browser, omega-observer, omega-play, omega-arcade, omega-auto, omega-fleet, and sovereign-intelligence: 130 KB pure-OM macOS browser (10.3 MB RAM, 0 JS VM) and 4.25x tighter 0.1% low pacing.',
       receipt: 'UOR & PLAY: E8_I8 JIT 21.44x vs Rust | 0 stutters >25ms Grace\nARCADE: 5-way bit-exact pixels | 34x-73x vs Python | 0 OOM'
     },
@@ -93,7 +93,7 @@
       pos: [6.4, 4.1, 14.8],
       pinOffset: 4.2,
       cam: { yaw: 0.34, pitch: 0.22, dist: 15.4, tx: 5.4, ty: 4.4, tz: 13.0 },
-      routes: { aienos: '/privacy/#wall-of-shame', interplane: '/#wall-of-shame', standalone: '#defense-horizon' },
+      routes: { aienos: '/privacy/#wall-of-shame', forge: '/#wall-of-shame', standalone: '#defense-horizon' },
       desc: 'Unifies omega-shield, omega-immune, omega-lambda, omega-ledger, omega-match, and omega-flight: 4.53M pkts/s WAF (1M x ReDoS safe), 0.85 ms FaaS (324x vs Docker), 6.62M tx/s Merkle DB, and 10 kHz CBF flight.',
       receipt: 'SECURITY: 26/26 CISA-KEV & CVE blocked | 0/4,096 DB corrupts\nMATCH & FLIGHT: 37.04M ops/s | 16 Lean 4 theorems (0 sorry)'
     }
@@ -1368,7 +1368,7 @@
   function resolveRoute(pt, site) {
     if (!pt || !pt.routes) return '#';
     if (site === 'aienos') return pt.routes.aienos;
-    if (site === 'interplane') return pt.routes.interplane;
+    if (site === 'forge') return pt.routes.forge;
     return pt.routes.standalone;
   }
 
