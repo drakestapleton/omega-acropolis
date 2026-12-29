@@ -58,7 +58,7 @@ assert.equal(/[A-Za-z0-9._-]+@[A-Za-z0-9-]+\.[A-Za-z]/.test(jsText), false, 'acr
 assert.equal(/[A-Za-z0-9._-]+@[A-Za-z0-9-]+\.[A-Za-z]/.test(cssText), false, 'acropolis.css contains email pattern');
 console.log('[PASS] Zero forbidden DOM/storage/cookie/network/policy/WASM tokens');
 
-/* 4. Exact interplane.io chkcss compliance on dist/acropolis.css */
+/* 4. Exact house-style chkcss compliance on dist/acropolis.css */
 assert.ok(cssText.startsWith(':root{'), 'acropolis.css must start at byte 0 with :root{');
 const CSS_BANNED = ['@import', 'http:', 'javascript:', '-moz-binding', 'expression(', 'image-set(', '//', 'url(', 'rgb(', 'rgba(', 'hsl(', 'hsla(', '\\'];
 for (const tok of CSS_BANNED) {
@@ -67,7 +67,7 @@ for (const tok of CSS_BANNED) {
 const firstCloseBrace = cssText.indexOf('}');
 assert.ok(firstCloseBrace > 6, 'acropolis.css missing closing brace for :root');
 assert.equal(cssText.indexOf('#', firstCloseBrace + 1), -1, 'acropolis.css contains # after :root block');
-console.log('[PASS] Exact interplane.io chkcss compliance on dist/acropolis.css');
+console.log('[PASS] Exact house-style chkcss compliance on dist/acropolis.css');
 
 /* 5. Verify Pure-Omega OM3D Binary Header, Payload FIPS 180-4 SHA-256 & 10 Cosmic Groups */
 assert.ok(om3dBytes.length >= 64);
